@@ -1,0 +1,83 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    width: 210mm;
+    height: 297mm;
+    margin: auto;
+    background-color: white;
+}
+
+.box-left {
+    width: 35%;
+    background-color: #484454;
+    color: white;
+    padding: 35px;
+}
+
+.box-left a {
+    color: #d4af37;
+}
+
+.box-right {
+    width: 65%;
+    padding: 35px;
+    background-color: #f4f4f4;
+}
+
+.bingkai-foto {
+    width: 240px;
+    height: 240px;
+    border: 3px solid #d4af37;
+    overflow: hidden;
+}
+
+.foto{
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+}
+
+h2 {
+    color: #d4af37;
+    font-size: 20px;
+    border-bottom: 15px solid #ccc;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+
+.box-right h2 {
+    color: #484454;
+}
+
+p, li, th, td {
+    font-size: 18px;
+    line-height: 1.5;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+td,
+th {
+    padding: 5px;
+}
+
+.sertifikat-container {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.foto-sertifikat {
+    width: 48%; 
+    height: auto;
+    border: 1px solid #ccc; 
+}
